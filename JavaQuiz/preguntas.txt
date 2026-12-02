@@ -1,0 +1,10 @@
+1. ¿Qué palabra clave se utiliza para crear un objeto en Java?;class;new;static;import;new
+2. ¿Qué estructura se usa para repetir un bloque de código un número fijo de veces?;if;switch;for;try;for
+3. ¿Para heredar de una clase que palabra clave se utiliza?;implements;extends;inherits;this;extends
+4. ¿Qué colección permite almacenar elementos de forma dinámica?;Array;ArrayList;String;Integer;ArrayList
+5. ¿Qué tipo de dato se usa para valores de verdadero o falso?;int;String;double;boolean;boolean
+6. ¿Qué método se ejecuta automáticamente al crear un objeto?;start();main();constructor();run();constructor()
+7. ¿Qué estructura se utiliza para manejar excepciones?;loop-catch;try-catch;if-else;switch-case;try-catch
+8. ¿Qué clase se utiliza para leer texto desde teclado en Java?;Printer;Scanner;Reader;InputText;Scanner
+9. ¿Qué colección no permite elementos duplicados?;List;ArrayList;Set;Queue;Set
+10.¿Qué método es el punto de entrada principal de un programa Java?;start();run();main();init();main()

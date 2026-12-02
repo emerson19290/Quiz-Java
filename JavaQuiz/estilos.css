@@ -1,0 +1,45 @@
+/* FONDO*/
+.root {
+    -fx-background-color: #161920;
+}
+
+/* LETRA Y COLOR */
+.label {
+    -fx-text-fill: #E0E4EF; 
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+/* BOTONES*/
+.button {
+    /* Estado normal del botón (Gris oscuro integrado con el fondo) */
+    -fx-background-color: #1D222D;
+    -fx-text-fill: #E0E4EF;        /* Letras del botón en el mismo tono claro */
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;   /* Esquinas redondeadas modernas */
+    -fx-border-radius: 10px;
+    -fx-border-color: #2A313E;     /* Un borde sutil para que se distinga del fondo */
+    -fx-border-width: 1px;
+    -fx-padding: 12px 24px;        /* Espaciado interno para que se vean estilizados */
+    -fx-cursor: hand;              /* Cambia el cursor a una mano interactiva */
+}
+
+.button:hover {
+    /* Estado cuando pasas el ratón (Se transforma en el naranja de Java) */
+    -fx-background-color: #E67E22; /* Fondo naranja vibrante */
+    -fx-text-fill: #FFFFFF;        /* Texto en blanco puro para contrastar perfectamente */
+    -fx-border-color: #F39C12;     /* Borde un poco más claro para dar sensación de luz */
+    
+    /* El efecto de brillo neón a los lados del botón */
+    -fx-effect: dropshadow(three-pass-box, rgba(230, 126, 34, 0.6), 15, 0, 0, 0);
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #E0E4EF;
+    -fx-opacity: 1;
+}
+
+.table-view .column-header {
+    -fx-background-color: #2A313E;
+    -fx-opacity: 1;
+}
